@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heróis Bíblicos</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- AOS (animações ao rolar a página) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    rel="stylesheet">
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="py-4 text-center bg-dark bg-opacity-50 shadow-sm">
+    <h1 class="fw-bold text-warning">Conheça os Heróis da Bíblia</h1>
+  </header>
+
+  <main class="container my-5">
+    <!-- Abraão -->
+    <div class="row align-items-center personagem mb-5" data-aos="fade-right">
+      <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+        <img src="img/abraao.png" alt="Abraão" class="img-fluid rounded shadow personagem-img">
+      </div>
+      <div class="col-md-8 info p-4 rounded">
+        <h2 class="text-warning">Abraão</h2>
+        <p>Conhecido como o “pai da fé”, Abraão foi chamado por Deus para ser o patriarca de uma grande nação. Sua obediência e fé marcaram a história de Israel.</p>
+      </div>
+    </div>
+
+    <!-- Moisés -->
+    <div class="row align-items-center personagem mb-5 flex-md-row-reverse" data-aos="fade-left">
+      <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+        <img src="img/moises.png" alt="Moisés" class="img-fluid rounded shadow personagem-img">
+      </div>
+      <div class="col-md-8 info p-4 rounded">
+        <h2 class="text-warning">Moisés</h2>
+        <p>Líder que libertou o povo de Israel do Egito e recebeu as Tábuas da Lei no Monte Sinai. Um dos maiores profetas do Antigo Testamento.</p>
+      </div>
+    </div>
+
+    <!-- Davi -->
+    <div class="row align-items-center personagem mb-5" data-aos="fade-right">
+      <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+        <img src="img/davi-Photoroom.png" alt="Davi" class="img-fluid rounded shadow personagem-img">
+      </div>
+      <div class="col-md-8 info p-4 rounded">
+        <h2 class="text-warning">Rei Davi</h2>
+        <p>Venceu o gigante Golias com uma pedra e se tornou o maior rei de Israel. Foi um homem segundo o coração de Deus, autor de muitos salmos.</p>
+      </div>
+    </div>
+
+    <!-- Sansão -->
+    <div class="row align-items-center personagem mb-5 flex-md-row-reverse" data-aos="fade-left">
+      <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+        <img src="img/sansao.png" alt="Sansão" class="img-fluid rounded shadow personagem-img">
+      </div>
+      <div class="col-md-8 info p-4 rounded">
+        <h2 class="text-warning">Sansão</h2>
+        <p>Conhecido por sua força sobrenatural, Sansão foi um juiz de Israel que lutou contra os filisteus. Sua força vinha de sua consagração a Deus.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-3 text-white-50">
+    © 2025 Heróis Bíblicos
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // duração das animações
+      once: true      // anima apenas uma vez
+    });
+  </script>
+    <!-- Botão de controle do som -->
+  <button id="btnSom" class="btn btn-warning rounded-circle shadow-lg">
+    🔊
+  </button>
+
+  <!-- Áudio de fundo -->
+  <audio id="musicaFundo" loop>
+    <source src="audio/videoplayback (1).weba" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    const musica = document.getElementById("musicaFundo");
+    const botaoSom = document.getElementById("btnSom");
+    let tocando = false;
+
+    botaoSom.addEventListener("click", () => {
+      if (!tocando) {
+        musica.play();
+        botaoSom.textContent = "🔈";
+        tocando = true;
+      } else {
+        musica.pause();
+        botaoSom.textContent = "🔊";
+        tocando = false;
+      }
+    });
+  </script>
+</body>
+</html>
+
+</body>
+</html>
